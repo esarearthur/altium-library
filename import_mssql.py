@@ -17,9 +17,9 @@ USER = "alib_V80ZKECKAO2N"
 PASSWORD = "941GKIIBH5AyGTza"
 
 # Edit with your local server parameters
-LocalDB = "altium_library"
+LocalDB = "altium_db"
 LocalServer = "localhost"
-LocalPort = "1434"
+LocalPort = "1433"
 LocalUser = "altium"
 LocalPass = "altium"
 
